@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarang Sajang ชิปปิ้งเกาหลี</title>
+<link rel="icon" href="assets/logo-web-160.webp">
+<meta name="description" content="Sarang Sajang ซารัง ซาจัง บริการกดเว็บเกาหลี พรีออเดอร์ ลงไซน์ และชิปปิ้งเกาหลี-ไทย รวมเคลียร์ภาษี">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Mitr:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE ร้านน่ารัก อบอุ่น แต่ชัดเรื่องเงิน เรต รอบส่ง และประกาศ
+   IDEA ของเล่นดินปั้นสีชมพูแบบโลโก้ร้าน: ทุกการ์ด ปุ่ม และหัวข้อนูนเหมือนปั้นขึ้นมา
+   PICTURE โลโก้จริงทั้งสองอันลอยซ้อนกันในฮีโร่ มีประกาย หัวใจ และเส้นทางประ
+   COLOUR ชมพู #e03a82 (ไลน์กดเว็บ) ม่วง #7a5bd6 (ไลน์ชิปปิ้ง) บนพื้นชมพูนม
+   TYPE Fredoka (ตัวอังกฤษกลมอ้วนแบบโลโก้) + Mitr (หัวข้อไทย) + IBM Plex Sans Thai (เนื้อความ)
+   LAYOUT นำทาง > แถบประกาศ > ฮีโร่ > เลือกไลน์ > ประกาศ > เรต+คำนวณ > ค่าส่ง > ปฏิทิน > ตามหาเจ้าของ > วิธีสั่ง > ชำระเงิน > ค่าบริการ > โกดัง > FAQ > ติดต่อ */
+:root{color-scheme:light dark;--bg:light-dark(#fff4f9,#1c1023);--paper:light-dark(#ffffff,#2a1934);--paper2:light-dark(#fff7fb,#241630);--ink:light-dark(#3a1d3f,#fbe9f3);--soft:light-dark(#74537a,#cbb3d4);--pink:light-dark(#e03a82,#ff7ab4);--pinkd:light-dark(#b8246a,#c94a8a);--pinkbg:light-dark(#ffe1ee,#46203e);--lav:light-dark(#6d4fd0,#b5a0ff);--lavd:light-dark(#4f35a8,#7f68d6);--lavbg:light-dark(#ece6ff,#31264d);--line:light-dark(#f6d3e3,#4b3255);--ok:light-dark(#1b8a5e,#5fd6a2);--okbg:light-dark(#dff5ea,#1f3a30);--no:light-dark(#c9304f,#ff8197);--amb:light-dark(#975f00,#ffc56b);--ambbg:light-dark(#fff1d6,#3d2f17);--gry:light-dark(#6b6070,#b8aebd);--grybg:light-dark(#f1ecf2,#352c3a);--sh:light-dark(rgba(224,58,130,.22),rgba(0,0,0,.45));--hi:light-dark(#ffffff,rgba(255,255,255,.08))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(circle at 12% 18%,color-mix(in srgb,var(--pink) 10%,transparent) 0 120px,transparent 121px),radial-gradient(circle at 88% 60%,color-mix(in srgb,var(--lav) 9%,transparent) 0 160px,transparent 161px);background-attachment:fixed}
+h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai",sans-serif;font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+.puff{font-family:Fredoka,Mitr,sans-serif;font-weight:700;color:var(--pink);text-shadow:3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,2px 2px 0 #fff,-2px -2px 0 #fff,2px -2px 0 #fff,-2px 2px 0 #fff,0 7px 0 color-mix(in srgb,var(--pink) 45%,#fff),0 12px 18px var(--sh)}
+.puff.l{color:var(--lav);text-shadow:3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,2px 2px 0 #fff,-2px -2px 0 #fff,2px -2px 0 #fff,-2px 2px 0 #fff,0 7px 0 color-mix(in srgb,var(--lav) 45%,#fff),0 12px 18px var(--sh)}
+h2.puff{font-family:Mitr,sans-serif;font-weight:600;font-size:clamp(28px,4vw,40px);margin-bottom:6px;text-shadow:0 3px 0 color-mix(in srgb,var(--pink) 16%,transparent)}
+h2.puff.l{text-shadow:0 3px 0 color-mix(in srgb,var(--lav) 16%,transparent)}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.band{padding-block:clamp(40px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.clay{background:linear-gradient(180deg,var(--paper),var(--paper2));border:1.5px solid var(--line);border-radius:28px;box-shadow:inset 0 1px 0 var(--hi),0 1px 2px color-mix(in srgb,var(--pink) 8%,transparent),0 12px 28px -16px var(--sh)}
+.card{padding:clamp(20px,3vw,32px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:500 16px Mitr,sans-serif;text-decoration:none;border:0;color:#fff;cursor:pointer;background:linear-gradient(180deg,#ff7db3,#e03a82);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 0 #c42b72,0 10px 18px -10px rgba(224,58,130,.6);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 0 #c42b72,0 4px 8px -6px rgba(224,58,130,.5)}
+.btn.lav{background:linear-gradient(180deg,#9c84f0,#6d4fd0);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 2px 0 #5a3fbb,0 10px 18px -10px rgba(109,79,208,.55)}
+.btn.alt{background:linear-gradient(180deg,#fff,#fff0f6);color:#c22d70;box-shadow:inset 0 0 0 1.5px #f6c6db,0 8px 18px -12px rgba(224,58,130,.4)}
+.btn.sm{min-height:42px;padding:0 16px;font-size:14px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.sub{color:var(--soft);margin:4px 0 20px;font-size:15px}.note{font-size:14px;color:var(--soft);margin:12px 0 0}
+input,select,textarea{font:16px "IBM Plex Sans Thai",sans-serif;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;min-height:46px;width:100%;box-shadow:inset 0 2px 4px color-mix(in srgb,var(--pink) 8%,transparent)}
+textarea{min-height:100px;resize:vertical}
+.ic{display:grid;place-items:center;border-radius:13px;flex:none;background:var(--pinkbg);color:var(--pink);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--pink) 18%,transparent)}
+.ic.l{background:var(--lavbg);color:var(--lav);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--lav) 18%,transparent)}
+[hidden]{display:none!important}
+.nw{white-space:nowrap}
+.rows{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px}
+.dots{display:none;justify-content:center;gap:8px;margin-top:14px}
+.dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:color-mix(in srgb,var(--pink) 25%,transparent);cursor:pointer}
+.dots button[aria-current=true]{background:var(--pink);width:24px;border-radius:5px}
+@media(max-width:900px){.rows{grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;margin:0 -2px;scrollbar-width:none}.rows::-webkit-scrollbar{display:none}.rows>*{scroll-snap-align:start}.dots{display:flex}}
+@media(max-width:520px){.rows{grid-auto-columns:86%}}
+.adm{display:none!important}body.admin .adm{display:block!important}body.admin .adm.flex{display:flex!important}
+.admbox{margin-top:18px;border:2px dashed var(--lav);border-radius:20px;padding:16px;background:var(--lavbg)}
+.admbox h3{font-size:17px;color:var(--lav);margin-bottom:10px}
+.frm{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end}
+.frm label,.lbl{display:block;font-size:14px;color:var(--soft)}
+.chk{display:flex;gap:8px;align-items:center;font-size:15px}.chk input{width:22px;min-height:22px;box-shadow:none}
+.msg{font-size:14px;margin-top:8px;color:var(--lav)}
+.x{min-height:36px;border-radius:10px;border:1.5px solid var(--no);background:transparent;color:var(--no);padding:0 10px;cursor:pointer;font:14px "IBM Plex Sans Thai",sans-serif;white-space:nowrap}
+.x.arm{background:var(--no);color:#fff}
+.e{min-height:36px;border-radius:10px;border:1.5px solid var(--lav);background:transparent;color:var(--lav);padding:0 10px;cursor:pointer;font:14px "IBM Plex Sans Thai",sans-serif;white-space:nowrap}
+.empty{color:var(--soft);font-size:15px;padding:12px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1.5px solid var(--line);box-shadow:0 6px 20px -14px var(--sh)}
+.top .in{display:flex;align-items:center;gap:14px;padding:8px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo img{width:52px;height:52px;border-radius:50%;box-shadow:0 4px 10px -4px var(--sh)}
+.logo b{font:700 21px/1 Fredoka,sans-serif;color:var(--pink)}.logo b span{color:var(--lav)}
+.logo small{display:block;font:500 13px Mitr,sans-serif;color:var(--soft)}
+.top nav{display:flex;gap:4px 16px;flex-wrap:wrap;margin-left:auto;font-size:15px;justify-content:flex-end}
+.top nav a{text-decoration:none;color:var(--soft);padding:6px 0}.top nav a:hover{color:var(--pink)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px;flex:none}
+@media(max-width:1060px){.top nav{display:none}.top .btn{margin-left:auto}}
+.annbar{display:none;background:linear-gradient(90deg,#7b5ce0,#a77de6 60%,#e66aa6);color:#fff;padding:10px max(5vw,16px);font-size:15px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+.annbar.on{display:block}
+.annbar .in{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.annbar b{font:500 15px Mitr,sans-serif}
+.annbar .t{flex:1 1 260px}
+.annbar a{background:#fff;color:#6d4fd0;text-decoration:none;border-radius:999px;padding:6px 14px;font:500 14px Mitr,sans-serif;white-space:nowrap}
+.annbar button{width:36px;height:36px;border-radius:50%;border:1.5px solid #fff8;background:transparent;color:#fff;font-size:16px;cursor:pointer;flex:none}
+.admbar{display:none;background:var(--ink);color:var(--bg);font-size:14px;padding:8px max(5vw,16px);gap:10px;align-items:center;flex-wrap:wrap}
+.admbar.on{display:flex}
+.admbar button{min-height:36px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;padding:0 14px;font:500 14px "IBM Plex Sans Thai",sans-serif;cursor:pointer}
+</style>
+<header class="top"><div class="in">
+  <a class="logo" href="#home" aria-label="Sarang Sajang หน้าแรก"><img src="assets/logo-web-160.webp" alt="" width="52" height="52"><span><b>Sarang <span>Sajang</span></b><small>ซารัง ซาจัง</small></span></a>
+  <nav aria-label="เมนู"><a href="#rate">เรตวันนี้</a><a href="#ship">ค่าส่ง</a><a href="#calendar">รอบส่งออก</a><a href="#parcels">ตามหาเจ้าของ</a><a href="#steps">วิธีสั่ง</a><a href="#warehouse">ที่อยู่โกดัง</a><a href="#faq">คำถาม</a><a href="#news">ประกาศ</a></nav>
+  <a class="btn" href="#line">ติดต่อสอบถาม</a>
+</div></header>
+<div class="admbar" id="admbar"><b>โหมดแอดมิน</b><span>แก้ประกาศ เรต ปฏิทิน รอบประจำ ตามหาเจ้าของ และข้อมูลชำระเงินได้ในหน้านี้ ลูกค้าไม่เห็นปุ่มแก้ไข</span><button type="button" id="admToggle">ดูแบบลูกค้า</button></div>
+<div class="annbar" id="annbar" role="region" aria-label="ประกาศปักหมุด"><div class="in"><b>📌 ประกาศ</b><span class="t" id="annTitle"></span><a href="#news" id="annMore">อ่านต่อ</a><button type="button" id="annClose" aria-label="ปิดแถบประกาศ">✕</button></div></div>
+
+<style>
+.hero{padding-bottom:clamp(24px,4vw,48px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(56px,8.5vw,108px);line-height:.95;letter-spacing:-.01em}
+.hero h1 span{display:block}
+.hero .th{font:500 clamp(20px,2.4vw,26px) Mitr,sans-serif;margin:18px 0 12px}
+.hero p{font-size:17px;color:var(--soft);max-width:34em;margin:0 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{background:linear-gradient(180deg,var(--paper),var(--pinkbg));border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;box-shadow:inset 0 2px 0 var(--hi),0 4px 10px -6px var(--sh)}
+.chips li::before{content:"♡ ";color:var(--pink)}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.stage{position:relative;width:100%;max-width:540px;margin-inline:auto;padding-bottom:8%}
+.stage .blob{position:absolute;inset:6% 4% 2% 6%;border-radius:50%;background:radial-gradient(circle at 40% 35%,color-mix(in srgb,var(--pink) 30%,transparent),color-mix(in srgb,var(--lav) 22%,transparent) 60%,transparent 72%)}
+.stage img{display:block;border-radius:50%;height:auto;filter:drop-shadow(0 16px 22px var(--sh))}
+.stage .l1{position:relative;width:76%;animation:bob 6s ease-in-out infinite}
+.stage .l2{position:absolute;width:44%;right:0;bottom:0;animation:bob 6s ease-in-out -3s infinite}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:380px}}
+</style>
+<section class="band hero" id="home"><div class="wrap">
+  <div>
+    <h1><span class="puff">Sarang</span><span class="puff l">Sajang</span></h1>
+    <div class="th">บริการกดเว็บเกาหลี ครบ จบ ในที่เดียว</div>
+    <p>กดเว็บได้ทุกเว็บเกาหลี พรีออเดอร์ ลงไซน์ และชิปปิ้งนำเข้ารวมเคลียร์ภาษี จ่ายค่านำเข้าเมื่อสินค้าถึงไทย อัปเดตสถานะให้ตลอดการสั่งซื้อ</p>
+    <ul class="chips"><li>คิดตามน้ำหนักจริง</li><li>ไม่ปัดเศษขีด</li><li>เปิดโค้ดเนมฟรี</li><li>ถ่ายรูปอัปเดต 1:1</li></ul>
+    <div class="cta"><a class="btn" href="#line">ติดต่อสอบถาม</a><a class="btn alt" href="#rate">ดูเรตวันนี้</a></div>
+  </div>
+  <div class="stage">
+    <div class="blob"></div>
+    <img class="l1" src="assets/logo-web-640.webp" alt="โลโก้ Sarang Sajang บริการกดเว็บเกาหลี" width="640" height="640">
+    <img class="l2" src="assets/logo-ship-640.webp" alt="โลโก้ Sarang Sajang ชิปปิ้งเกาหลี" width="640" height="640">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M70 18 C88 26 94 42 88 58" fill="none" stroke="#e03a82" stroke-width=".8" stroke-dasharray="1.2 2.4" stroke-linecap="round" opacity=".7"/>
+      <g fill="#ff8fbe"><path d="M92 14l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1z"/><path d="M8 82l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></g>
+      <g fill="#a993f0"><path d="M54 92l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/><path d="M4 30l.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7z"/></g>
+      <g fill="#ff7ab0"><path d="M84 76c-1-1.6-3.6-.4-2 1.4l2 2 2-2c1.6-1.8-1-3-2-1.4z"/><path d="M14 8c-1-1.6-3.6-.4-2 1.4l2 2 2-2c1.6-1.8-1-3-2-1.4z"/></g>
+    </svg>
+  </div>
+</div></section>
+
+<style>
+.pick{text-align:center}
+.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;text-align:left}
+.ln{border-radius:32px;padding:24px;display:flex;flex-direction:column;gap:12px;text-decoration:none;border:3px solid;transition:transform .2s}
+.ln:hover{transform:translateY(-3px)}
+.kv{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kpi{background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px}
+.ln.p .kpi b{color:var(--pink);font:600 16px Fredoka,Mitr,sans-serif}.ln.l .kpi b{color:var(--lav);font:600 16px Fredoka,Mitr,sans-serif}
+.hrs{font-size:14px;color:var(--soft);padding:4px 2px}
+.prep{margin:0;font-size:14px;background:color-mix(in srgb,var(--paper) 70%,transparent);border:1.5px dashed var(--line);border-radius:14px;padding:8px 12px}
+.prep b{font-weight:600;margin-right:6px}
+.ln .go{margin-top:auto;display:flex;gap:12px;align-items:stretch}
+.golink{flex:1;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--paper);border-radius:18px;padding:12px 16px;text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--line)}
+.golink:hover{box-shadow:inset 0 0 0 2px var(--pink)}.ln.l .golink:hover{box-shadow:inset 0 0 0 2px var(--lav)}
+.golink b{font:500 18px Mitr,sans-serif}.ln.p .golink b{color:var(--pink)}.ln.l .golink b{color:var(--lav)}
+.golink span span{font-size:14px;color:var(--soft)}
+.qr{display:flex;flex-direction:column;align-items:center;gap:2px;background:#fff;border-radius:14px;padding:6px 6px 4px;color:#3a1d3f;box-shadow:inset 0 0 0 1.5px var(--line)}
+.qr small{font-size:11px;color:#74537a;white-space:nowrap}
+.more{font-size:15px;text-decoration:none;font-weight:500;align-self:flex-start}.ln.p .more{color:var(--pink)}.ln.l .more{color:var(--lav)}
+.more:hover{text-decoration:underline}
+@media(max-width:900px){.qr{display:none}}
+.ln.p{background:linear-gradient(180deg,var(--paper),var(--pinkbg));border-color:var(--pink);box-shadow:inset 0 1px 0 var(--hi),0 18px 34px -20px rgba(224,58,130,.55)}
+.ln.l{background:linear-gradient(180deg,var(--paper),var(--lavbg));border-color:var(--lav);box-shadow:inset 0 1px 0 var(--hi),0 18px 34px -20px rgba(109,79,208,.55)}
+.ln .hd{display:flex;align-items:center;gap:16px}
+.ln img{width:96px;height:96px;border-radius:50%;flex:none;box-shadow:0 8px 16px -8px var(--sh)}
+.ln h3{font-size:clamp(23px,2.8vw,30px)}
+.ln ul{margin:0;padding-left:20px;font-size:15px}
+.ln .ic{width:44px;height:44px;font:600 20px Mitr,sans-serif}
+.ln ul{margin-top:2px}
+@media(max-width:520px){.ln .hd{flex-direction:column;align-items:flex-start;gap:10px}.ln img{width:72px;height:72px}.ln h3{font-size:24px}}
+@media(max-width:720px){.lines{grid-template-columns:1fr}}
+</style>
+<section class="band pick" id="line"><div class="wrap">
+  <h2 class="puff">ใครเป็นคนกดสั่ง?</h2>
+  <p class="sub">ซารังมี 2 ไลน์ เลือกให้ตรงงาน แอดมินตอบได้ไวขึ้นค่ะ · งดสั่งทาง DM</p>
+  <div class="lines">
+    <div class="ln p">
+      <div class="hd"><img src="assets/logo-web-160.webp" alt="" width="96" height="96"><div><h3>สอบถาม<span class="nw">กดเว็บเกาหลี</span></h3><div class="kv"><span class="kpi">เรตวันนี้ <b id="lnRate">0.0264</b></span><span class="hrs">ตอบทุกวัน 10:00–23:00 น.</span></div></div></div>
+      <ul><li>กดได้ทุกเว็บเกาหลี ส่งลิงก์มาได้เลย</li><li>พรีออเดอร์และลงไซน์</li><li>ดูแลจนของถึงมือ ไม่ต้องทักไลน์ชิปปิ้งเพิ่ม</li></ul>
+      <p class="prep"><b>เตรียมก่อนทัก</b> ลิงก์สินค้า สี ไซซ์ และจำนวน</p>
+      <div class="go"><a class="golink" href="https://lin.ee/NrK84O6"><span><b>SRJ ซารัง กดเว็บ</b><br><span>lin.ee/NrK84O6</span></span><span class="ic" aria-hidden="true">→</span></a><div class="qr"><svg viewBox="0 0 27 27" width="76" height="76" role="img" aria-label="QR Code ไลน์" shape-rendering="crispEdges"><rect width="27" height="27" fill="#fff"/><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM19 2h1v1h-1zM25 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM19 6h1v1h-1zM25 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM1 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM25 13h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM5 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM20 14h1v1h-1zM24 14h1v1h-1zM1 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM13 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM1 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM13 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM21 18h1v1h-1zM1 19h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM25 19h1v1h-1zM1 20h1v1h-1zM7 20h1v1h-1zM12 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM12 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM1 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM7 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM1 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM1 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM22 25h1v1h-1zM25 25h1v1h-1z" fill="currentColor"/></svg><small>สแกนด้วยมือถือ</small></div></div>
+      <a class="more" href="#rate">ดูเรตและคำนวณราคา ↓</a>
+    </div>
+    <div class="ln l">
+      <div class="hd"><img src="assets/logo-ship-160.webp" alt="" width="96" height="96"><div><h3>สอบถามบริการ<span class="nw">ชิปปิ้ง</span> <span class="nw">เกาหลี-ไทย</span></h3><div class="kv"><span class="kpi">แอร์ <b>390</b> · เรือ <b>180</b> บาท/กก.</span><span class="hrs">10:00–23:00 น. · หยุดวันอาทิตย์และวันหยุดนักขัตฤกษ์</span></div></div></div>
+      <ul><li>ขอเปิดโค้ดเนม ฟรี</li><li>ถามรอบส่ง ค่าส่ง และสถานะพัสดุ</li><li>แจ้งรับพัสดุจากตามหาเจ้าของ</li></ul>
+      <p class="prep"><b>เตรียมก่อนทัก</b> โค้ดเนม หรือเลขพัสดุ และรูปหลักฐานการสั่งซื้อ</p>
+      <div class="go"><a class="golink" href="https://lin.ee/WH3lXqFv"><span><b>SRJ ชิปปิ้งเกาหลี</b><br><span>lin.ee/WH3lXqFv</span></span><span class="ic l" aria-hidden="true">→</span></a><div class="qr l"><svg viewBox="0 0 27 27" width="76" height="76" role="img" aria-label="QR Code ไลน์" shape-rendering="crispEdges"><rect width="27" height="27" fill="#fff"/><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM14 2h1v1h-1zM19 2h1v1h-1zM25 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM25 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM1 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM1 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM13 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM25 13h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM20 14h1v1h-1zM24 14h1v1h-1zM1 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM1 16h1v1h-1zM8 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM1 17h1v1h-1zM3 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM17 18h1v1h-1zM21 18h1v1h-1zM1 19h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM25 19h1v1h-1zM1 20h1v1h-1zM7 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM24 20h1v1h-1zM1 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM1 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM7 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM1 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM1 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM22 25h1v1h-1zM25 25h1v1h-1z" fill="currentColor"/></svg><small>สแกนด้วยมือถือ</small></div></div>
+      <a class="more" href="#warehouse">ดูที่อยู่โกดัง · รอบส่งออก ↓</a>
+    </div>
+  </div>
+</div></section>
+
+
+<style>
+.rate .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.tiers{width:100%;border-collapse:collapse;font-size:16px}
+.tiers td{padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.tiers td:last-child{text-align:right;font:600 24px Fredoka,Mitr,sans-serif;color:var(--pink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tiers tr:last-child td{border:0}
+.stale{display:none;margin:10px 0 0;background:var(--ambbg);color:var(--amb);border-radius:12px;padding:8px 12px;font-size:14px}
+.stale.on{display:block}
+.sites{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.sites span{background:var(--lavbg);color:var(--lav);border-radius:10px;padding:3px 10px;font-size:14px;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--lav) 18%,transparent)}
+.calc{background:linear-gradient(180deg,#8f74ea,#6d4fd0)!important;color:#fff;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 22px 36px -18px rgba(109,79,208,.6)!important}
+.calc h3{font-size:26px}
+.calc .sub,.calc .note{color:#f1ecff}
+.calc label{display:block;font-size:15px;margin:14px 0 6px}
+.field{display:flex;gap:8px;align-items:center}
+.calc input,.calc select{height:50px;border-radius:14px;border:0;font-weight:500;font-size:18px;color:#3a1d3f;background:#fff;box-shadow:inset 0 2px 4px rgba(0,0,0,.12)}
+.field input,.field select{flex:1}
+.field .u{font-weight:600;font-size:17px;padding:0 4px;white-space:nowrap}
+.dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:6px;align-items:center}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.presets button,.calc .clr{min-height:36px;border-radius:999px;border:1.5px solid #fff8;background:#ffffff14;color:#fff;padding:0 12px;font:14px "IBM Plex Sans Thai",sans-serif;cursor:pointer}
+.presets button:hover{background:#ffffff30}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg button{min-height:46px;border-radius:14px;border:2px solid #fff6;background:transparent;color:#fff;font:500 15px "IBM Plex Sans Thai",sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:#6d4fd0;border-color:#fff;box-shadow:0 3px 0 #4f35a8}
+.out{margin-top:20px;background:#ffffff22;border-radius:20px;padding:16px 18px;box-shadow:inset 0 2px 0 #ffffff30}
+.out .row{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:3px 0}
+.out .row b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.out .total{border-top:1px solid #fff5;margin-top:8px;padding-top:10px;font:600 clamp(26px,3.6vw,36px) Mitr,sans-serif}
+@media(max-width:840px){.rate .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band rate" id="rate"><div class="wrap">
+  <div class="clay card">
+    <h2 class="puff">เรตกดเว็บวันนี้</h2>
+    <p class="sub">บาทต่อวอน · อัปเดตล่าสุด <b id="rateDate"></b></p>
+    <table class="tiers" id="tiers"><tbody></tbody></table>
+    <p class="stale" id="stale">เรตนี้อัปเดตเกิน 1 วันแล้ว อาจไม่ใช่เรตล่าสุด เช็กกับไลน์กดเว็บก่อนโอนนะคะ</p>
+    <p class="note" id="rateNote"></p>
+    <div class="sites" aria-label="เว็บที่กดได้"><span>Musinsa lv.9</span><span>SSG</span><span>Coupang</span><span>Withmuu</span><span>Fans</span><span>SMTOWN Store</span><span>KREAM</span><span>Stussy</span><span>29CM</span><span>Olive Young</span><span>Naver</span><span>และเว็บอื่นๆ</span></div>
+    <div class="adm admbox">
+      <h3>แก้เรตวันนี้ (วันที่และเวลาใส่ให้อัตโนมัติตอนบันทึก)</h3>
+      <div class="frm">
+        <div><label for="r0">กดเว็บ ลงที่อยู่ลูกค้า</label><input id="r0" type="number" step="0.0001"></div>
+        <div><label for="r1">ยอด ₩300,000+</label><input id="r1" type="number" step="0.0001"></div>
+        <div><label for="r2">ยอด ₩1,000,000+</label><input id="r2" type="number" step="0.0001"></div>
+        <div><label for="rShop">ชิปปิ้งร้าน</label><input id="rShop" type="number" step="0.0001"></div>
+        <div><label for="rAdd">บวกเมื่อต่ำกว่า ₩30,000 (บาท)</label><input id="rAdd" type="number" step="1"></div>
+      </div>
+      <button type="button" class="btn lav sm" id="rSave" style="margin-top:12px">บันทึกเรต</button><div class="msg" id="rMsg"></div>
+    </div>
+  </div>
+  <form class="clay card calc" id="calc" autocomplete="off">
+    <h3>คำนวณค่าใช้จ่ายคร่าวๆ</h3>
+    <p class="sub">ใส่ราคาเป็นวอน น้ำหนัก และขนาดกล่องถ้ามี</p>
+    <label for="won">ราคาสินค้า</label>
+    <div class="field"><input id="won" type="number" inputmode="numeric" min="0" step="100" value="85000"><span class="u">₩</span></div>
+    <label for="mode">ประเภทการกด</label>
+    <select id="mode"><option value="web">กดเว็บ ลงที่อยู่ลูกค้า</option><option value="shop">ชิปปิ้งร้าน</option></select>
+    <label for="kg">น้ำหนักจริง</label>
+    <div class="field"><input id="kg" type="number" inputmode="decimal" min="0" step="0.1" value="1.5"><span class="u">กก.</span><button type="button" class="clr" id="kgClear">ล้าง</button></div>
+    <div class="presets" id="presets" aria-label="เพิ่มน้ำหนักโดยประมาณ"></div>
+    <label>ขนาดกล่อง กว้าง × ยาว × สูง (ไม่บังคับ คิดเฉพาะทางแอร์)</label>
+    <div class="dims"><input id="dW" type="number" inputmode="decimal" min="0" placeholder="กว้าง" aria-label="กว้าง ซม."><input id="dL" type="number" inputmode="decimal" min="0" placeholder="ยาว" aria-label="ยาว ซม."><input id="dH" type="number" inputmode="decimal" min="0" placeholder="สูง" aria-label="สูง ซม."><span class="u">ซม.</span></div>
+    <div class="presets" id="boxes" aria-label="ขนาดกล่องมาตรฐานเกาหลี"></div>
+    <label>ส่งแบบ</label>
+    <div class="seg" id="seg"></div>
+    <div class="out" aria-live="polite">
+      <div class="row"><span>ค่าสินค้า</span><b id="oGoods">–</b></div>
+      <div class="row"><span>น้ำหนักที่ใช้คิด</span><b id="oKg">–</b></div>
+      <div class="row"><span>ค่าส่งเกาหลี–ไทย</span><b id="oShip">–</b></div>
+      <div class="row total"><span>รวมประมาณ</span><b id="oTotal">–</b></div>
+    </div>
+    <p class="note">ส่งทางแอร์และใส่ขนาดกล่อง ระบบใช้ค่าที่มากกว่าระหว่างน้ำหนักจริงกับน้ำหนักปริมาตร (ก×ย×ส ซม. ÷ 6,000) ตามเงื่อนไขที่มีผล 16 ธ.ค. 2569 สำหรับสินค้าที่เข้าหลักเกณฑ์ · ทางเรือคิดน้ำหนักจริง · น้ำหนักในปุ่มเป็นค่าประมาณ · ยังไม่รวมค่าส่งในไทยและค่าบริการเพิ่ม ยอดจริงแอดมินแจ้งเมื่อของถึงไทย</p>
+  </form>
+</div></section>
+
+<style>
+.ship{background:linear-gradient(180deg,var(--pinkbg),var(--bg))}
+.ship .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:24px}
+.ship .head p{margin:6px 0 0;color:var(--soft);max-width:46em}
+.plans{gap:16px}
+.plan{padding:20px;display:flex;flex-direction:column;gap:6px}
+.plan.hot{border:2.5px solid var(--pink)}
+.plan .top2{display:flex;align-items:center;gap:10px}
+.plan .ic{width:44px;height:44px}
+.plan h3{font-size:19px;color:var(--lav)}
+.price{font:700 46px/1 Fredoka,Mitr,sans-serif;color:var(--pink);margin:8px 0 4px;white-space:nowrap}
+.price small{font:400 16px "IBM Plex Sans Thai",sans-serif;color:var(--soft)}
+.plan ul{list-style:none;padding:0;margin:8px 0;font-size:15px}
+.plan li{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-top:1.5px dashed var(--line)}
+.plan li b{white-space:nowrap;font-weight:500}
+.y{color:var(--ok)}.n{color:var(--no)}
+.fit{margin-top:auto;background:var(--lavbg);border-radius:14px;padding:10px 12px;font-size:14px}
+</style>
+<section class="band ship" id="ship"><div class="wrap">
+  <div class="head">
+    <div><h2 class="puff">ค่าชิปปิ้งเกาหลี รวมเคลียร์ภาษี</h2><p>คิดตามน้ำหนักจริง ไม่ปัดเศษขีด ไม่มีขั้นต่ำ · ตั้งแต่ 16 ธ.ค. 2569 ส่งทางแอร์ สินค้าชิ้นใหญ่น้ำหนักเบาที่เข้าหลักเกณฑ์อาจคิดน้ำหนักปริมาตร · เรตนี้มีผลตั้งแต่รอบแอร์ 21/11</p></div>
+    <a class="btn alt" href="#calendar">ดูรอบส่งออก</a>
+  </div>
+  <div class="plans rows" id="plans" aria-label="แบบการส่ง 4 แบบ"></div><div class="dots" data-for="plans"></div>
+</div></section>
+
+<style>
+.cal .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:24px;align-items:start}
+.calhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 12px}
+.calhead h3{font:600 26px Mitr,sans-serif}
+.calhead button{width:46px;height:46px;border-radius:14px;border:0;color:var(--pink);font-size:22px;cursor:pointer;background:var(--pinkbg);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--pink) 18%,transparent)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:13px;height:13px;border-radius:5px;display:inline-block}
+.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font-size:13px;text-align:center;color:var(--soft)}
+.day{min-height:96px;background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:6px;display:flex;flex-direction:column;gap:3px;text-align:left;font:inherit;color:inherit;box-shadow:inset 0 -3px 0 color-mix(in srgb,var(--pink) 6%,transparent)}
+.day.out{opacity:.35}.day.sun{background:var(--grybg)}
+.day.today{border-color:var(--pink);box-shadow:inset 0 0 0 1.5px var(--pink)}
+.day .d{font:600 15px Fredoka,Mitr,sans-serif}
+.day .sunl{font-size:12px;color:var(--gry)}
+.ev{font-size:12px;line-height:1.3;border-radius:7px;padding:2px 5px;overflow-wrap:anywhere}
+.t-airc{background:light-dark(#ffe9d9,#43281a);color:light-dark(#b8480d,#ffb48a)}.t-air{background:var(--pink);color:#fff}.t-seac{background:light-dark(#ddf1ff,#15324b);color:light-dark(#0a679f,#8fd0ff)}.t-sea{background:var(--lav);color:#fff}.t-arrive{background:var(--okbg);color:var(--ok)}.t-close{background:var(--grybg);color:var(--gry)}.t-note{background:var(--ambbg);color:var(--amb)}
+i.t-airc{background:light-dark(#f08a4b,#ff9a5c)}i.t-air{background:var(--pink)}i.t-seac{background:light-dark(#3aa0e0,#5fb8ff)}i.t-sea{background:var(--lav)}i.t-arrive{background:var(--ok)}i.t-close{background:var(--gry)}i.t-note{background:var(--amb)}
+body.admin .day{cursor:pointer}body.admin .day:hover{border-color:var(--lav)}
+.agenda{list-style:none;margin:0;padding:0}
+.agenda li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1.5px dashed var(--line)}
+.agenda li.past{opacity:.5}
+.agenda .chips2{display:flex;flex-wrap:wrap;gap:6px}
+.agenda .ev{display:inline-flex;align-items:center;gap:6px}
+.agtog{margin-top:12px;min-height:42px;width:100%;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--pink);font:500 15px Mitr,sans-serif;cursor:pointer}
+.agtog:hover{border-color:var(--pink)}
+.agenda .dt{font:500 15px Mitr,sans-serif;white-space:nowrap}
+.agenda .ev{font-size:14px;padding:4px 8px;justify-self:start}
+.agenda .rec{font-size:12px;color:var(--soft)}
+.agenda .x{display:none;min-height:26px;padding:0 8px;font-size:12px;border-radius:8px;background:var(--paper)}body.admin .agenda .x{display:inline-block}
+.rules{list-style:none;padding:0;margin:0 0 10px}
+.rules li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.status{font-size:14px;color:var(--soft);margin-top:10px}
+@media(max-width:920px){.cal .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.day{min-height:56px;padding:4px}.day .ev{font-size:0;padding:0;height:6px;border-radius:3px}.day .sunl{display:none}.grid7{gap:4px}}
+</style>
+<section class="band cal" id="calendar"><div class="wrap">
+  <div>
+    <h2 class="puff">รอบส่งออกประจำเดือน</h2>
+    <p class="sub">วันปิดรับและส่งออกของแอร์และเรือ วันของถึงไทย และวันหยุด · ชิปปิ้งหยุดวันอาทิตย์และวันหยุดนักขัตฤกษ์ วันหยุดไม่มีอัปเดตของเข้า</p>
+    <div class="legend" id="legend"></div>
+    <div class="calhead"><button type="button" id="mPrev" aria-label="เดือนก่อน">‹</button><h3 id="mTitle"></h3><button type="button" id="mNext" aria-label="เดือนถัดไป">›</button></div>
+    <div class="grid7" id="dows"></div>
+    <div class="grid7" id="days" style="margin-top:6px"></div>
+    <p class="status" id="calStatus"></p>
+  </div>
+  <div class="clay card">
+    <h3 style="font-size:22px">กำหนดการเดือนนี้</h3>
+    <ul class="agenda" id="agenda"></ul><div id="agTog"></div>
+    <div class="adm admbox">
+      <h3>รอบประจำ (ขึ้นให้เองทุกสัปดาห์)</h3>
+      <ul class="rules" id="rulesList"></ul>
+      <div class="frm">
+        <div><label for="sDow">ทุกวัน</label><select id="sDow"></select></div>
+        <div><label for="sType">ประเภท</label><select id="sType"></select></div>
+        <div style="grid-column:1/-1"><label for="sLabel">ข้อความ</label><input id="sLabel" maxlength="60" placeholder="เช่น 12:00 น. (ไม่ใส่ก็ได้)"></div>
+      </div>
+      <button type="button" class="btn lav sm" id="sAdd" style="margin-top:12px">เพิ่มรอบประจำ</button><div class="msg" id="sMsg"></div>
+      <p class="note">วันไหนลง "ชิปปิ้งหยุด" ไว้ รอบประจำของวันนั้นจะไม่แสดง</p>
+    </div>
+    <div class="adm admbox">
+      <h3>เพิ่มกำหนดการเฉพาะวัน</h3>
+      <div class="frm" style="grid-template-columns:1fr">
+        <div><label for="eDate">วันที่ (กดช่องวันในปฏิทินก็ได้)</label><input id="eDate" type="date"></div>
+        <div><label for="eType">ประเภท</label><select id="eType"></select></div>
+        <div><label for="eLabel">ข้อความ</label><input id="eLabel" maxlength="60" placeholder="เช่น ชิปปิ้งหยุดวันพ่อ"></div>
+      </div>
+      <button type="button" class="btn lav sm" id="eAdd" style="margin-top:12px">เพิ่มลงปฏิทิน</button><div class="msg" id="eMsg"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.par{background:var(--lavbg)}
+.par .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:16px}
+.par .head p{margin:6px 0 0;color:var(--soft);max-width:40em}
+.par .search{max-width:340px}
+.tbl{overflow-x:auto;padding:0}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-weight:500;color:var(--soft);padding:14px;border-bottom:1.5px solid var(--line);white-space:nowrap}
+.tbl td{padding:12px 14px;border-bottom:1.5px dashed var(--line);vertical-align:top}
+.tbl tr:last-child td{border:0}
+.tbl td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.tbl thead{display:none}.tbl tr{display:grid;padding:10px 14px;border-bottom:1.5px dashed var(--line)}.tbl td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.tbl td::before{content:attr(data-l);color:var(--soft)}.tbl td:empty{display:none}}
+</style>
+<section class="band par" id="parcels"><div class="wrap">
+  <div class="head">
+    <div><h2 class="puff l">ตามหาเจ้าของ</h2><p>พัสดุที่เข้าโกดังเกาหลีโดยไม่มีโค้ดเนม หรือโค้ดเนมไม่ชัด ถ้าเป็นของคุณ แคปหลักฐานการสั่งซื้อ แล้วทักไลน์ชิปปิ้งเพื่อแจ้งรับ</p></div>
+    <input class="search" id="pSearch" type="search" placeholder="ค้นหาชื่อร้าน เลขพัสดุ หรือชื่อผู้รับ" aria-label="ค้นหาพัสดุ">
+  </div>
+  <div class="clay tbl"><table><thead><tr><th>วันที่เข้าโกดัง</th><th>ร้าน / ผู้ส่ง</th><th>เลขพัสดุ</th><th>ชื่อบนกล่อง</th><th>น้ำหนัก</th><th>หมายเหตุ</th></tr></thead><tbody id="pBody"></tbody></table></div>
+  <div class="cta" style="margin-top:20px"><a class="btn lav" href="https://lin.ee/WH3lXqFv">แจ้งรับพัสดุทางไลน์ชิปปิ้ง</a></div>
+  <div class="adm admbox">
+    <h3>เพิ่มพัสดุตามหาเจ้าของ</h3>
+    <div class="frm">
+      <div><label for="pDate">วันที่เข้าโกดัง</label><input id="pDate" type="date"></div>
+      <div><label for="pShop">ร้าน / ผู้ส่ง</label><input id="pShop" maxlength="60"></div>
+      <div><label for="pTrack">เลขพัสดุ (ใส่บางส่วนได้)</label><input id="pTrack" maxlength="40"></div>
+      <div><label for="pName">ชื่อบนกล่อง</label><input id="pName" maxlength="60"></div>
+      <div><label for="pKg">น้ำหนัก (กก.)</label><input id="pKg" type="number" step="0.01"></div>
+      <div><label for="pNote">หมายเหตุ</label><input id="pNote" maxlength="80"></div>
+    </div>
+    <button type="button" class="btn lav sm" id="pAdd" style="margin-top:12px">เพิ่มพัสดุ</button><div class="msg" id="pMsg"></div>
+  </div>
+</div></section>
+
+<style>
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:5px;gap:4px;margin:8px 0 22px}
+.tabs button{min-height:46px;border-radius:999px;border:0;background:transparent;color:var(--soft);padding:0 14px;font:500 15px Mitr,sans-serif;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--pink);color:#fff;box-shadow:0 6px 14px -8px rgba(224,58,130,.7)}
+.tabs button.l[aria-selected=true]{background:var(--lav);box-shadow:0 6px 14px -8px rgba(109,79,208,.7)}
+.track{list-style:none;margin:0;padding:0;counter-reset:s;gap:12px}
+.track:not([hidden]){animation:fadeup .35s ease-out}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}}
+.track li{counter-increment:s;padding:18px;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-items:start;border-radius:22px}
+.track li::before{content:counter(s);grid-row:span 2;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:var(--pinkbg);color:var(--pink);font:600 18px Fredoka,Mitr,sans-serif;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--pink) 18%,transparent)}
+.track.l li::before{background:var(--lavbg);color:var(--lav);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--lav) 18%,transparent)}
+.track h3{font-size:17px;line-height:1.3;margin:8px 0 4px}
+.track p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:600px){.track li{padding:16px}}
+</style>
+<section class="band steps" id="steps"><div class="wrap">
+  <h2 class="puff">วิธีสั่งกับซารัง</h2>
+  <div class="tabs" role="tablist"><button type="button" role="tab" id="tabWeb" aria-selected="true" aria-controls="stWeb">ให้ซารังกดให้</button><button type="button" role="tab" class="l" id="tabShip" aria-selected="false" aria-controls="stShip">กดเอง ส่งเข้าโกดัง</button></div>
+  <ol class="track rows" id="stWeb" role="tabpanel" aria-labelledby="tabWeb">
+    <li class="clay"><h3>ส่งลิงก์สินค้า</h3><p>ทักไลน์กดเว็บ ส่งลิงก์ สี ไซซ์ และจำนวนที่ต้องการ</p></li>
+    <li class="clay"><h3>แอดมินแจ้งยอด</h3><p>คิดค่าสินค้าตามเรตของวัน ยอดต่ำกว่า ₩30,000 บวก 20 บาท</p></li>
+    <li class="clay"><h3>ชำระค่าสินค้า</h3><p>ชำระตามช่องทางที่แอดมินแจ้ง บัตรเครดิตบวก 3% แล้วร้านกดสั่งให้</p></li>
+    <li class="clay"><h3>ของเข้าโกดังเกาหลี</h3><p>ถ่ายรูปอัปเดต แล้วนับเข้ารอบส่งออกตามปฏิทิน</p></li>
+    <li class="clay"><h3>ของถึงไทย จัดส่ง</h3><p>แอดมินแจ้งค่าส่งและค่านำเข้า ชำระแล้วส่งถึงมือ</p></li>
+  </ol>
+  <ol class="track l rows" id="stShip" role="tabpanel" aria-labelledby="tabShip" hidden>
+    <li class="clay"><h3>เปิดโค้ดเนม</h3><p>ทักไลน์ชิปปิ้งขอโค้ดเนม ฟรี ใช้เป็นชื่อผู้รับที่โกดังเกาหลี</p></li>
+    <li class="clay"><h3>กดสินค้าลงที่อยู่โกดัง</h3><p>ใส่โค้ดเนมพร้อมแบบส่ง เช่น SRJ00-Air หรือ SRJ00-Sea ตามหัวข้อที่อยู่โกดัง</p></li>
+    <li class="clay"><h3>รอของเข้าโกดัง</h3><p>โกดังถ่ายรูปอัปเดต 1:1 และนับเข้ารอบส่งออก ไม่ต้องแจ้งเลขพัสดุ</p></li>
+    <li class="clay"><h3>ของถึงไทย แจ้งค่าบริการ</h3><p>แอดมินแจ้งค่าส่งตามน้ำหนักที่ใช้คิด ชำระแล้วจัดส่งถึงมือ</p></li>
+  </ol>
+  <div class="dots" data-for="stWeb"></div><div class="dots" data-for="stShip" hidden></div>
+</div></section>
+
+
+<style>
+.fees .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.list{list-style:none;margin:14px 0 0;padding:0}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.list li b{white-space:nowrap;color:var(--pink);font-weight:600}
+.rulesbox h3{font-size:19px;color:var(--lav);margin:18px 0 6px}
+.rulesbox h3:first-child{margin-top:0}
+.rulesbox ul{margin:0;padding-left:20px}
+.warn{margin-top:18px;background:var(--pinkbg);border-radius:16px;padding:12px 16px;font-size:15px}
+.boxtbl{overflow-x:auto;margin-top:12px;border:1.5px solid var(--line);border-radius:16px}
+.boxtbl table{width:100%;border-collapse:collapse;font-size:14px}
+.boxtbl th{text-align:left;font-weight:500;color:var(--soft);background:var(--pinkbg);padding:8px 10px}
+.boxtbl td{padding:8px 10px;border-top:1px dashed var(--line)}
+.boxtbl .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:840px){.fees .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band fees" id="fees"><div class="wrap">
+  <div>
+    <h2 class="puff">ค่าบริการเพิ่มเติม</h2>
+    <ul class="list">
+      <li><span>ซองขาว ซองการ์ด ซองขนาดเล็ก</span><b>ไม่แกะ</b></li>
+      <li><span>ชิปปิ้งต่ำกว่า 1 กก.</span><b>15 บาท/กล่อง</b></li>
+      <li><span>แกะอัลบั้ม เอากลับเฉพาะการ์ด</span><b>30 บาท/อัลบั้ม</b></li>
+      <li><span>แกะอัลบั้ม เอาอัลบั้มกลับ</span><b>25 บาท/ชิ้น</b></li>
+      <li><span>แยกส่งหลายบ้าน (ยกเว้นกล่องแรก)</span><b>15 บาท/บ้าน</b></li>
+      <li><span>แยกการ์ดส่งแอร์ อัลบั้มส่งเรือ</span><b>20 บาท/ลัง</b></li>
+      <li><span>ชำระด้วยบัตรเครดิต</span><b>+3%</b></li>
+      <li><span>ส่งในไทย EMS</span><b>เริ่ม 30 บาท</b></li>
+    </ul>
+    <p class="warn">สินค้าหายระหว่างขนส่ง รับเคลม 100%</p>
+  </div>
+  <div class="clay card rulesbox">
+    <h3>วิธีคิดน้ำหนัก เฉพาะทางแอร์ (ตั้งแต่ 16 ธ.ค. 2569)</h3>
+    <ul><li>น้ำหนักปริมาตร = กว้าง × ยาว × สูง (ซม.) ÷ 6,000</li><li>ใช้ค่าที่มากกว่าระหว่างน้ำหนักจริงกับน้ำหนักปริมาตร</li><li>หน่วยเดิมเป็นมิลลิเมตร ให้แปลงเป็นเซนติเมตรก่อนคำนวณ</li><li>ใช้กับสินค้าที่เข้าหลักเกณฑ์เท่านั้น ไม่แน่ใจ สอบถามร้านก่อนสั่งซื้อ</li></ul>
+    <div class="boxtbl"><table><thead><tr><th>กล่องมาตรฐานเกาหลี</th><th>ก × ย × ส (ซม.)</th><th>น้ำหนักปริมาตร</th></tr></thead><tbody>
+      <tr><td>4호 (เบอร์ 4)</td><td class="num">60 × 40 × 43</td><td class="num">17.2 กก.</td></tr>
+      <tr><td>5호 (เบอร์ 5)</td><td class="num">50 × 35 × 36</td><td class="num">10.5 กก.</td></tr>
+      <tr><td>6호 (เบอร์ 6)</td><td class="num">45 × 33 × 30</td><td class="num">7.425 กก. (ปัดเป็น 7.5)</td></tr>
+    </tbody></table></div>
+    <h3>ส่งแอร์ไม่รีแพ็ค</h3>
+    <ul><li>สินค้าต้องหนักมากกว่า 4 กก./ลัง</li><li>มีรูปอัปเดตพร้อมน้ำหนัก ไม่ต้องแจ้งเลขพัสดุ</li></ul>
+    <h3>ส่งเรือไม่รีแพ็ค</h3>
+    <ul><li>น้ำหนักไม่ต่ำกว่า 1 กก.</li><li>กล่องต้องไม่เล็กเกินไป เพราะเสี่ยงสูญหาย</li></ul>
+    <p class="note">ถ้าไม่ตรงเงื่อนไข โกดังจะรีแพ็คให้ทันทีและคิดราคารีแพ็ค</p>
+    <h3>แยกส่งหลายที่อยู่</h3>
+    <ul><li>สินค้าต้องแยกห่อมาเป็นรายการอยู่แล้ว ร้านไม่แกะห่อเพื่อแยก</li><li>กล่องที่หนักไม่ถึง 1 กก. หลังแยก คิดเพิ่ม 15 บาท/กล่อง</li></ul>
+    <p class="warn">งดรับสินค้าผิดกฎหมาย แบรนด์เนมปลอม และเครื่องดื่มแอลกอฮอล์ · แบรนด์เนม น้ำหอม ตุ๊กตา และของชิ้นใหญ่น้ำหนักเบา สอบถามก่อนกดทุกครั้ง</p>
+  </div>
+</div></section>
+
+<style>
+.wh{background:var(--lavbg)}
+.wh .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:24px;align-items:start}
+.code{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:15px;margin:14px 0}
+.code b{font:600 16px Fredoka,Mitr,sans-serif;color:var(--pink);white-space:nowrap}
+.whtop{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:6px}
+.seg2{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:4px;gap:4px}
+.seg2 button{min-height:40px;border-radius:999px;border:0;background:transparent;color:var(--soft);padding:0 18px;font:500 15px Mitr,sans-serif;cursor:pointer}
+.seg2 button[aria-pressed=true]{background:var(--lav);color:#fff;box-shadow:0 6px 14px -8px rgba(109,79,208,.7)}
+.addr .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.addr .row:last-of-type{border:0}
+.addr .row>span{color:var(--soft);font-size:14px}
+.addr code{font:500 16px "IBM Plex Sans Thai",sans-serif;overflow-wrap:anywhere}
+.addr .hl code{color:var(--lav);font-weight:600}
+.copy{min-height:42px;padding:0 14px;border-radius:12px;border:0;background:var(--lavbg);color:var(--lav);font:500 14px "IBM Plex Sans Thai",sans-serif;cursor:pointer;white-space:nowrap;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--lav) 18%,transparent)}
+.copy.done{background:var(--okbg);color:var(--ok)}
+.addr .all{width:100%;margin-top:12px}
+@media(max-width:840px){.wh .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.addr .row{grid-template-columns:minmax(0,1fr) auto}.addr .row>span{grid-column:1/-1}}
+</style>
+<section class="band wh" id="warehouse"><div class="wrap">
+  <div>
+    <h2 class="puff l">ที่อยู่โกดังเกาหลี</h2>
+    <p>ใช้ได้เมื่อได้รับโค้ดเนมจากไลน์ชิปปิ้งแล้ว แทน xx ด้วยเลขโค้ดเนมของคุณ เช่น โค้ดเนม 00 ใส่ SRJ00</p>
+    <div class="code">
+      <b>(SRJxx-Air)</b><span>ส่งแอร์ ใส่ในบรรทัด Details</span>
+      <b>(SRJxx-Sea)</b><span>ส่งเรือ ใส่ในบรรทัด Details</span>
+      <b>no-repack</b><span>เติมท้ายบรรทัด Details ถ้าไม่ต้องการรีแพ็ค</span>
+    </div>
+    <p class="note">เลือกแบบส่งเพียงแบบเดียว · ตอนค้นหาที่อยู่ ระบบอาจขึ้นเป็น 경기도 광주시 신현동 312-2 เลือกอันไหนก็ได้ เป็นที่เดียวกัน · ลืมใส่โค้ดเนม ดูหัวข้อตามหาเจ้าของ</p>
+  </div>
+  <div class="clay card addr">
+    <div class="whtop"><div class="seg2" id="whMode" role="group" aria-label="เลือกแบบส่ง"><button type="button" data-m="Air" aria-pressed="true">ส่งแอร์</button><button type="button" data-m="Sea" aria-pressed="false">ส่งเรือ</button></div><label class="chk"><input id="whNo" type="checkbox"> ไม่รีแพ็ค</label></div>
+    <div class="row"><span>ผู้รับ (Name)</span><code id="a1">SRJxx</code><button type="button" class="copy" data-c="a1">คัดลอก</button></div>
+    <div class="row"><span>เบอร์โทร</span><code id="a2">010-5041-4933</code><button type="button" class="copy" data-c="a2">คัดลอก</button></div>
+    <div class="row"><span>ที่อยู่</span><code id="a3">(12820) 경기도 광주시 오포읍 문형산안길28번길21-15</code><button type="button" class="copy" data-c="a3">คัดลอก</button></div>
+    <div class="row hl"><span>บรรทัด Details</span><code id="a4">(SRJxx-Air)</code><button type="button" class="copy" data-c="a4">คัดลอก</button></div>
+    <button type="button" class="btn lav all" id="copyAll">คัดลอกทั้งหมด</button>
+  </div>
+</div></section>
+
+<style>
+.faq .wrap{max-width:860px}
+.faq details{margin-bottom:12px;border-radius:20px}
+.faq summary{cursor:pointer;padding:16px 20px;font:500 17px Mitr,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:11px;display:grid;place-items:center;color:var(--pink);background:var(--pinkbg);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--pink) 18%,transparent);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0;padding:0 20px 18px;color:var(--soft)}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2 class="puff" style="margin-bottom:18px">คำถามที่พบบ่อย</h2>
+  <details class="clay"><summary>ควรทักไลน์ไหน</summary><p>ถ้าอยากให้ร้านกดสินค้าให้ พรีออเดอร์ หรือลงไซน์ ทักไลน์ SRJ ซารัง กดเว็บ ถ้ากดเองแล้วจะส่งเข้าโกดัง ขอโค้ดเนม หรือถามรอบส่ง ทักไลน์ SRJ ชิปปิ้งเกาหลี ออเดอร์ที่ร้านกดให้ ไลน์กดเว็บดูแลจนของถึงมือ</p></details>
+  <details class="clay"><summary>"รวมเคลียร์ภาษี" หมายความว่าอะไร</summary><p>ค่าส่งต่อกิโลรวมค่าเคลียร์ภาษีนำเข้าไว้แล้ว ค่าส่งก้อนนี้จ่ายตอนสินค้าถึงไทย โดยแอดมินแจ้งยอดตามน้ำหนักที่ใช้คิด</p></details>
+  <details class="clay"><summary>คิดค่าส่งตามน้ำหนักจริง หรือคิดไดเมนชั่น</summary><p>สินค้าทั่วไปคิดตามน้ำหนักจริง ไม่ปัดเศษขีด ตั้งแต่ 16 ธ.ค. 2569 เฉพาะการส่งทางแอร์ สินค้าที่ขนาดใหญ่แต่น้ำหนักเบาและเข้าหลักเกณฑ์ จะเทียบกับน้ำหนักปริมาตร (ก×ย×ส ซม. ÷ 6,000) แล้วใช้ค่าที่มากกว่า เช่น กล่องเบอร์ 5 (50×35×36 ซม.) มีน้ำหนักปริมาตร 10.5 กก. ทางเรือยังคิดน้ำหนักจริง ไม่แน่ใจว่าเข้าเกณฑ์ไหม สอบถามร้านก่อนสั่งซื้อ</p></details>
+  <details class="clay"><summary>ส่งแอร์กับเรือต่างกันยังไง</summary><p>แอร์ส่งออก 2 รอบต่อสัปดาห์ ถึงไทยประมาณ 2–3 วันหลังส่งออก เรือส่งออก 1 รอบต่อสัปดาห์ ถึงไทยประมาณ 20–30 วัน ราคาเรือถูกกว่ามาก ดูวันส่งออกได้ในปฏิทินรอบส่ง</p></details>
+  <details class="clay"><summary>รีแพ็คกับไม่รีแพ็คต่างกันยังไง</summary><p>แบบรีแพ็ค โกดังแกะเช็คสินค้าให้ และถ้าของมีปัญหา ไม่ตรง สเกล หรือต้องเปลี่ยน/คืน ยังทำได้ แบบไม่รีแพ็คถูกกว่า แต่ไม่แกะเช็คและเปลี่ยน/คืนไม่ได้ เหมาะกับของที่ร้านค้ารีแพ็คมาแล้วหรือของจำนวนมาก</p></details>
+  <details class="clay"><summary>ลืมใส่โค้ดเนมตอนกดสินค้า ทำยังไง</summary><p>ดูหัวข้อตามหาเจ้าของ ถ้าเจอพัสดุของคุณ แคปหลักฐานการสั่งซื้อแล้วทักไลน์ชิปปิ้งเพื่อแจ้งรับ</p></details>
+  <details class="clay"><summary>สินค้าหายระหว่างขนส่ง</summary><p>ร้านรับเคลม 100%</p></details>
+  <details class="clay"><summary>ซองการ์ดหรือซองเล็ก ร้านแกะไหม</summary><p>ซองขาว ซองการ์ด และซองขนาดเล็ก ร้านไม่แกะ ส่วนอัลบั้ม ถ้าต้องการแกะ มีค่าบริการตามตารางค่าบริการเพิ่มเติม</p></details>
+  <details class="clay"><summary>สินค้าแบบไหนส่งไม่ได้</summary><p>สินค้าผิดกฎหมาย แบรนด์เนมปลอม และเครื่องดื่มแอลกอฮอล์ ส่วนแบรนด์เนม น้ำหอม ตุ๊กตา และของชิ้นใหญ่น้ำหนักเบา ให้ทักถามก่อนกดทุกครั้ง</p></details>
+  <details class="clay"><summary>ร้านเปิดกี่โมง หยุดวันไหน</summary><p>ร้านเปิด 10:00–23:00 น. ไลน์กดเว็บตอบทุกวัน ส่วนชิปปิ้งหยุดวันอาทิตย์และวันหยุดนักขัตฤกษ์ วันหยุดไม่มีอัปเดตของเข้า วันหยุดพิเศษดูได้ในปฏิทินและประกาศ</p></details>
+</div></section>
+
+<style>
+.news{background:linear-gradient(180deg,transparent,var(--lavbg) 30%,var(--lavbg))}
+.news .head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.posts{display:grid;gap:16px}
+.post{padding:22px 24px}
+.post.pin{border-color:var(--lav);border-width:2.5px}
+.post .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.tag{font-size:13px;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.tag.pin{background:var(--lav);color:#fff}.tag.d{background:var(--grybg);color:var(--gry)}.tag.soon{background:var(--ambbg);color:var(--amb)}.tag.now{background:var(--okbg);color:var(--ok)}
+.post h3{font-size:clamp(20px,2.4vw,24px);margin-bottom:8px}
+.post .body{white-space:pre-line;font-size:16px;overflow:hidden}
+.post:not(.open) .body{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.post .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.tog{min-height:40px;border-radius:999px;border:1.5px solid var(--lav);background:var(--paper);color:var(--lav);padding:0 16px;font:500 14px Mitr,sans-serif;cursor:pointer}
+.post.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 6px color-mix(in srgb,var(--lav) 40%,transparent)}}
+#oldWrap{margin-top:16px}
+</style>
+<section class="band news" id="news"><div class="wrap">
+  <div class="head"><div><h2 class="puff l">ประกาศ/ข่าวสาร</h2><p class="sub" style="margin-bottom:0">เงื่อนไขใหม่ รอบส่ง และวันหยุดร้าน อ่านก่อนสั่งทุกครั้งนะคะ</p></div></div>
+  <div class="posts" id="posts"></div>
+  <div id="oldWrap"></div>
+  <div class="adm admbox" id="postForm">
+    <h3 id="pfTitle">เพิ่มประกาศ</h3>
+    <div class="frm">
+      <div style="grid-column:1/-1"><label for="nTitle">หัวข้อ</label><input id="nTitle" maxlength="120"></div>
+      <div style="grid-column:1/-1"><label for="nBody">เนื้อหา (ขึ้นบรรทัดใหม่ได้)</label><textarea id="nBody" style="min-height:180px" maxlength="5000"></textarea></div>
+      <div><label for="nDate">วันที่ประกาศ</label><input id="nDate" type="date"></div>
+      <div><label for="nEff">วันที่มีผล (ไม่บังคับ)</label><input id="nEff" type="date"></div>
+      <label class="chk"><input id="nPin" type="checkbox"> ปักหมุด (ขึ้นแถบด้านบนเว็บ)</label>
+    </div>
+    <div class="row" style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button type="button" class="btn lav sm" id="nSave">บันทึกประกาศ</button><button type="button" class="btn alt sm" id="nCancel" hidden>ยกเลิกการแก้ไข</button></div>
+    <div class="msg" id="nMsg"></div>
+  </div>
+</div></section>
+<style>
+.contact{background:linear-gradient(135deg,#ff7db3,#e03a82 55%,#a75fd8);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.contact h2{font:600 clamp(32px,4.4vw,48px)/1.15 Mitr,sans-serif;text-shadow:0 4px 0 rgba(0,0,0,.12)}
+.contact p{margin:10px 0 22px;font-size:17px}
+.contact .btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.links a{display:flex;align-items:center;gap:12px;background:#ffffff26;border-radius:20px;padding:14px 16px;text-decoration:none;box-shadow:inset 0 2px 0 #ffffff40}
+.links a:hover{background:#ffffff3d}
+.links img{width:44px;height:44px;border-radius:50%;flex:none}
+.links span{display:block;font-size:14px;opacity:.95}
+.links b{font:500 17px Mitr,sans-serif;overflow-wrap:anywhere}
+footer{background:var(--ink);color:var(--bg);font-size:14px;text-align:center;padding:20px 16px}
+@media(max-width:840px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:420px){.links{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>อยากได้ของจากเกาหลี ทักซารังได้เลย</h2>
+    <p>สั่งและสอบถามทางไลน์เท่านั้น งด DM · เปิด 10:00–23:00 น. · กดเว็บตอบทุกวัน · ชิปปิ้งหยุดวันอาทิตย์และวันหยุดนักขัตฤกษ์ · รีวิวจากลูกค้าจริงอยู่ใต้แฮชแท็ก #sarangt_review บน X</p>
+    <div class="cta"><a class="btn alt" href="#line">ติดต่อสอบถาม</a><a class="btn alt" href="https://x.com/hashtag/sarangt_review">ดูรีวิวลูกค้า</a></div>
+  </div>
+  <div class="links">
+    <a href="https://lin.ee/NrK84O6"><img src="assets/logo-web-160.webp" alt="" width="44" height="44"><span><span>LINE กดเว็บ</span><b>SRJ ซารัง กดเว็บ</b></span></a>
+    <a href="https://lin.ee/WH3lXqFv"><img src="assets/logo-ship-160.webp" alt="" width="44" height="44"><span><span>LINE ชิปปิ้ง</span><b>SRJ ชิปปิ้งเกาหลี</b></span></a>
+    <a href="https://x.com/sarang_sajang"><span><span>X (Twitter)</span><b>@sarang_sajang</b></span></a>
+    <a href="https://www.instagram.com/sarang_sajang"><span><span>Instagram</span><b>sarang_sajang</b></span></a>
+  </div>
+</div></section>
+<footer>© Sarang Sajang ซารัง ซาจัง · กดเว็บเกาหลี พรีออเดอร์ ชิปปิ้ง ลงไซน์</footer>
+
+<script>
+{
+  // ค่าเริ่มต้น: ผู้ชมที่ยังไม่ได้ล็อกอินเห็นชุดนี้ (Claude อัปเดตให้เมื่อร้านแจ้ง)
+  const DEF_RATE = {ts:new Date(2026,11,3,14,0).getTime(), r:[0.0264,0.0263,0.0262], shop:0.0262, add:20};
+  const DEF_POSTS = [{id:"dim-2569", title:"ประกาศปรับเงื่อนไขการจัดส่งสินค้า: คิดน้ำหนักปริมาตร", date:"2026-12-02", eff:"2026-12-16", pin:true,
+    body:"ทางร้านขอแจ้งปรับเงื่อนไขการคิดค่าขนส่งสำหรับสินค้าบางประเภทที่มีขนาดใหญ่แต่น้ำหนักเบา ซึ่งอาจเข้าหลักเกณฑ์การคิดน้ำหนักปริมาตร (Dimension / Volumetric Weight)\n\nกรณีสินค้าเข้าหลักเกณฑ์ จะมีการเปรียบเทียบระหว่าง\n• น้ำหนักจริง (Actual Weight)\n• น้ำหนักปริมาตร (Volumetric Weight)\nโดยจะเลือกน้ำหนักที่มากกว่ามาใช้ในการคำนวณค่าขนส่ง\n\nสูตรคำนวณน้ำหนักปริมาตร\nกว้าง (ซม.) × ยาว (ซม.) × สูง (ซม.) ÷ 6,000\n\nเงื่อนไขดังกล่าวใช้สำหรับสินค้าบางรายการที่เข้าหลักเกณฑ์เท่านั้น ไม่ได้หมายความว่าสินค้าทุกชิ้นจะถูกคิดน้ำหนักปริมาตร\n\n📌 เงื่อนไขใหม่นี้มีผลตั้งแต่วันที่ 16 ธันวาคม 2569 เป็นต้นไป\n\nสำหรับสินค้าที่มีขนาดใหญ่ น้ำหนักเบา หรือไม่แน่ใจว่าเข้าข่ายคิด Dimension หรือไม่ สามารถสอบถามทางร้านก่อนสั่งซื้อได้ค่ะ"}];
+  const DEF_SCHED = [];
+  const DEF_EVENTS = [{"id": "e0", "date": "2026-12-01", "type": "airc", "label": ""}, {"id": "e1", "date": "2026-12-02", "type": "air", "label": ""}, {"id": "e2", "date": "2026-12-03", "type": "seac", "label": ""}, {"id": "e3", "date": "2026-12-04", "type": "sea", "label": ""}, {"id": "e4", "date": "2026-12-05", "type": "airc", "label": ""}, {"id": "e5", "date": "2026-12-05", "type": "close", "label": "วันพ่อ · โกดังไทยหยุด"}, {"id": "e6", "date": "2026-12-06", "type": "air", "label": ""}, {"id": "e7", "date": "2026-12-07", "type": "close", "label": "ชดเชยวันพ่อ · โกดังไทยหยุด"}, {"id": "e8", "date": "2026-12-08", "type": "airc", "label": ""}, {"id": "e9", "date": "2026-12-09", "type": "air", "label": ""}, {"id": "e10", "date": "2026-12-10", "type": "seac", "label": ""}, {"id": "e11", "date": "2026-12-11", "type": "sea", "label": ""}, {"id": "e12", "date": "2026-12-12", "type": "airc", "label": ""}, {"id": "e13", "date": "2026-12-13", "type": "air", "label": ""}, {"id": "e14", "date": "2026-12-15", "type": "airc", "label": ""}, {"id": "e15", "date": "2026-12-15", "type": "seac", "label": ""}, {"id": "e16", "date": "2026-12-16", "type": "air", "label": ""}, {"id": "e17", "date": "2026-12-16", "type": "sea", "label": ""}, {"id": "e18", "date": "2026-12-19", "type": "airc", "label": ""}, {"id": "e19", "date": "2026-12-20", "type": "air", "label": ""}, {"id": "e20", "date": "2026-12-22", "type": "airc", "label": ""}, {"id": "e21", "date": "2026-12-22", "type": "seac", "label": ""}, {"id": "e22", "date": "2026-12-23", "type": "air", "label": ""}, {"id": "e23", "date": "2026-12-23", "type": "sea", "label": ""}, {"id": "e24", "date": "2026-12-25", "type": "close", "label": "คริสต์มาส · โกดังเกาหลีหยุด"}, {"id": "e25", "date": "2026-12-29", "type": "airc", "label": ""}, {"id": "e26", "date": "2026-12-29", "type": "seac", "label": ""}, {"id": "e27", "date": "2026-12-30", "type": "air", "label": ""}, {"id": "e28", "date": "2026-12-30", "type": "sea", "label": ""}, {"id": "e29", "date": "2026-12-31", "type": "close", "label": "สิ้นปี · โกดังไทยหยุด"}, {"id": "e30", "date": "2027-01-01", "type": "close", "label": "ปีใหม่ · โกดังไทยและเกาหลีหยุด"}, {"id": "e31", "date": "2027-01-02", "type": "close", "label": "หยุดพิเศษ · โกดังไทยหยุด"}];
+  const MIN = [0,300000,1000000], TL = ["กดเว็บ ลงที่อยู่ลูกค้า","ยอด ₩300,000 ขึ้นไป","ยอด ₩1,000,000 ขึ้นไป"];
+  const PLANS = [
+    {id:"sea-r",name:"เรือ รีแพ็ค",kg:180,check:true,round:"1 รอบ/สัปดาห์",days:"20–30 วัน",fit:"ต้องการเช็คของ ไม่รีบใช้ ราคาถูก",sea:true},
+    {id:"air-r",name:"แอร์ รีแพ็ค",kg:390,check:true,round:"2 รอบ/สัปดาห์",days:"2–3 วัน",fit:"ต้องการเช็คของ ได้ของไว",hot:true},
+    {id:"sea-n",name:"เรือ ไม่รีแพ็ค",kg:139,check:false,round:"1 รอบ/สัปดาห์",days:"20–30 วัน",fit:"ร้านรีแพ็คมาแล้ว หรือของจำนวนมาก",sea:true},
+    {id:"air-n",name:"แอร์ ไม่รีแพ็ค",kg:370,check:false,round:"2 รอบ/สัปดาห์",days:"2–3 วัน",fit:"ร้านรีแพ็คมาแล้ว หรือของจำนวนมาก"}
+  ];
+  const TYPES = {airc:"แอร์ปิดรอบ",air:"แอร์ส่งออก",seac:"เรือปิดรอบ",sea:"เรือส่งออก",arrive:"ของถึงไทย",close:"ชิปปิ้งหยุด",note:"อื่นๆ"};
+  const ORDER = Object.keys(TYPES);
+  const BOXES = [["กล่องเบอร์ 4",60,40,43],["กล่องเบอร์ 5",50,35,36],["กล่องเบอร์ 6",45,33,30]];
+  const PRESETS = [["อัลบั้ม K-pop",0.5],["เสื้อยืด",0.3],["รองเท้าผ้าใบ",1.5],["เสื้อกันหนาว",1.2],["สกินแคร์ 1 ชิ้น",0.2]];
+  const MONTHS = ["มกราคม","กุมภาพันธ์","มีนาคม","เมษายน","พฤษภาคม","มิถุนายน","กรกฎาคม","สิงหาคม","กันยายน","ตุลาคม","พฤศจิกายน","ธันวาคม"];
+  const MS = ["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
+  const DOW = ["อา","จ","อ","พ","พฤ","ศ","ส"], DOWF = ["อาทิตย์","จันทร์","อังคาร","พุธ","พฤหัสบดี","ศุกร์","เสาร์"];
+  const SVG_PLANE = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg>';
+  const SVG_SHIP = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h18l-2.5 5h-13z"/><path d="M6 14V9h12v5M9 9V6h6v3"/></svg>';
+
+  const $ = id => document.getElementById(id);
+  const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const baht = n => "฿" + n.toLocaleString("th-TH",{maximumFractionDigits:2});
+  const pad = n => String(n).padStart(2,"0");
+  const ymd = d => d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+  const thDate = s => { if (!/^\d{4}-\d\d-\d\d$/.test(s||"")) return ""; return (+s.slice(8,10)) + " " + MS[+s.slice(5,7)-1] + " " + (+s.slice(0,4)+543); };
+  const thStamp = ts => { const d = new Date(ts); return d.getDate()+" "+MS[d.getMonth()]+" "+(d.getFullYear()+543)+" · "+pad(d.getHours())+":"+pad(d.getMinutes())+" น."; };
+  const now = new Date(), todayS = ymd(now);
+  const store = {get(k){try{return localStorage.getItem(k)}catch{return null}}, set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+
+  let rate = DEF_RATE, posts = DEF_POSTS.slice(), sched = DEF_SCHED.slice(), events = DEF_EVENTS.slice(), parcels = [];
+  let db = null, admin = false, admView = true, plan = "air-r", showOld = false, editId = null;
+  let viewY = now.getFullYear(), viewM = now.getMonth(), agOpen = false;
+  const open = new Set();
+
+  function errText(err){ const c = err && err.code; if (c === "invalid_argument") return "บันทึกไม่ได้: บัญชีนี้ไม่มีสิทธิ์แก้ไข"; if (c === "quota_exceeded") return "พื้นที่เก็บข้อมูลเต็ม ลบรายการเก่าก่อน"; if (!db) return "ยังเชื่อมต่อที่เก็บข้อมูลไม่ได้ ลองรีเฟรชหน้า"; return "บันทึกไม่สำเร็จ ลองอีกครั้ง"; }
+  function armDelete(btn, fn){ if (btn.classList.contains("arm")) { btn.disabled = true; fn().catch(err => { btn.disabled = false; alertMsg(err); }); return; } btn.classList.add("arm"); btn.textContent = "กดอีกครั้งเพื่อลบ"; setTimeout(() => { if (btn.isConnected) { btn.classList.remove("arm"); btn.textContent = "ลบ"; } }, 3000); }
+  let alertMsg = () => {};
+
+  /* ---------- announcements ---------- */
+  function sortedPosts(){ return posts.slice().sort((a,b) => (b.pin?1:0)-(a.pin?1:0) || (b.date||"").localeCompare(a.date||"") || (b.ts||0)-(a.ts||0)); }
+  function postHTML(p){
+    const effTag = p.eff ? (p.eff > todayS ? `<span class="tag soon">มีผล ${esc(thDate(p.eff))}</span>` : `<span class="tag now">มีผลแล้ว ตั้งแต่ ${esc(thDate(p.eff))}</span>`) : "";
+    const isOpen = open.has(p.id), tools = admin && admView ? `<button type="button" class="e" data-edit="${esc(p.id)}">แก้ไข</button><button type="button" class="x" data-pdel2="${esc(p.id)}">ลบ</button>` : "";
+    return `<article class="clay post${p.pin?" pin":""}${isOpen?" open":""}" id="post-${esc(p.id)}"><div class="meta">${p.pin?'<span class="tag pin">📌 ปักหมุด</span>':""}<span class="tag d">ประกาศ ${esc(thDate(p.date))}</span>${effTag}</div><h3>${esc(p.title)}</h3><div class="body">${esc(p.body)}</div><div class="row"><button type="button" class="tog" data-tog="${esc(p.id)}" aria-expanded="${isOpen}">${isOpen?"ย่อ":"อ่านต่อ"}</button>${tools}</div></article>`;
+  }
+  function renderPosts(){
+    const list = sortedPosts(), main = list.slice(0,3), old = list.slice(3);
+    $("posts").innerHTML = main.length ? main.map(postHTML).join("") : `<p class="empty">ยังไม่มีประกาศ</p>`;
+    $("oldWrap").innerHTML = old.length ? (showOld ? `<div class="posts">${old.map(postHTML).join("")}</div>` : "") + `<button type="button" class="tog" id="oldTog" style="margin-top:14px">${showOld?"ซ่อนประกาศเก่า":"ดูประกาศเก่าทั้งหมด ("+old.length+")"}</button>` : "";
+    const pin = list.find(p => p.pin), key = pin ? pin.id + ":" + (pin.ts||pin.date) : "";
+    $("annbar").classList.toggle("on", !!pin && store.get("srj-ann-closed") !== key);
+    if (pin) { $("annTitle").textContent = pin.title; $("annMore").dataset.id = pin.id; $("annClose").dataset.key = key; }
+  }
+  document.addEventListener("click", e => {
+    const t = e.target.closest("[data-tog]");
+    if (t) { const id = t.dataset.tog; open.has(id) ? open.delete(id) : open.add(id); renderPosts(); return; }
+    if (e.target.id === "oldTog") { showOld = !showOld; renderPosts(); return; }
+    const ed = e.target.closest("[data-edit]");
+    if (ed) { const p = posts.find(x => x.id === ed.dataset.edit); if (!p) return; editId = p.id; $("nTitle").value = p.title; $("nBody").value = p.body; $("nDate").value = p.date; $("nEff").value = p.eff || ""; $("nPin").checked = !!p.pin; $("pfTitle").textContent = "แก้ไขประกาศ"; $("nCancel").hidden = false; $("postForm").scrollIntoView({behavior:"smooth",block:"center"}); return; }
+    const dl = e.target.closest("[data-pdel2]");
+    if (dl) { alertMsg = err => { $("nMsg").textContent = errText(err); }; armDelete(dl, () => db.collection("posts").doc(dl.dataset.pdel2).delete()); }
+  });
+  $("annMore").addEventListener("click", e => {
+    const id = e.currentTarget.dataset.id; if (!id) return; e.preventDefault();
+    open.add(id); const list = sortedPosts(); if (list.findIndex(p => p.id === id) >= 3) showOld = true; renderPosts();
+    const el = $("post-" + id); if (el) { el.scrollIntoView({behavior:"smooth",block:"start"}); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+  });
+  $("annClose").addEventListener("click", e => { store.set("srj-ann-closed", e.currentTarget.dataset.key || ""); $("annbar").classList.remove("on"); });
+  function resetPostForm(){ editId = null; for (const id of ["nTitle","nBody","nEff"]) $(id).value = ""; $("nDate").value = todayS; $("nPin").checked = false; $("pfTitle").textContent = "เพิ่มประกาศ"; $("nCancel").hidden = true; }
+  $("nCancel").addEventListener("click", resetPostForm);
+  $("nSave").addEventListener("click", async () => {
+    const d = {title:$("nTitle").value.trim(), body:$("nBody").value.trim(), date:$("nDate").value || todayS, eff:$("nEff").value || "", pin:$("nPin").checked, ts:Date.now()};
+    if (!d.title || !d.body) { $("nMsg").textContent = "ใส่หัวข้อและเนื้อหาก่อน"; return; }
+    $("nMsg").textContent = "กำลังบันทึก…";
+    try { if (editId) await db.collection("posts").doc(editId).set(d); else await db.collection("posts").add(d); $("nMsg").textContent = editId ? "แก้ไขแล้ว" : "ลงประกาศแล้ว"; resetPostForm(); }
+    catch (err) { $("nMsg").textContent = errText(err); }
+  });
+
+  /* ---------- rates & calculator ---------- */
+  function renderRate(){
+    $("rateDate").textContent = thStamp(rate.ts);
+    $("lnRate").textContent = (+rate.r[0]).toFixed(4);
+    $("stale").classList.toggle("on", Date.now() - rate.ts > 864e5);
+    $("tiers").tBodies[0].innerHTML = rate.r.map((r,i) => `<tr><td>${TL[i]}</td><td>${esc((+r).toFixed(4))}</td></tr>`).join("") + `<tr><td>ชิปปิ้งร้าน</td><td>${esc((+rate.shop).toFixed(4))}</td></tr>`;
+    $("rateNote").textContent = `กดเว็บรวมบิลได้ · ยอดต่ำกว่า ₩30,000 บวก ${rate.add} บาท · จ่ายบัตรเครดิตบวก 3%`;
+    $("r0").value = rate.r[0]; $("r1").value = rate.r[1]; $("r2").value = rate.r[2]; $("rShop").value = rate.shop; $("rAdd").value = rate.add;
+    calc();
+  }
+  $("plans").innerHTML = PLANS.map(p => `<article class="clay plan${p.hot?" hot":""}"><div class="top2"><span class="ic${p.sea?" l":""}" aria-hidden="true">${p.sea?SVG_SHIP:SVG_PLANE}</span><h3>${p.name}</h3></div><div class="price">${p.kg} <small>บาท/กก.</small></div><ul><li>ถ่ายรูปอัปเดต 1:1 <b class="y">✓ มี</b></li><li>แกะเช็คสินค้า ${p.check?'<b class="y">✓ มี</b>':'<b class="n">✕ ไม่มี</b>'}</li><li>เปลี่ยน/คืนได้ ${p.check?'<b class="y">✓ ได้</b>':'<b class="n">✕ ไม่ได้</b>'}</li><li>รอบส่งออก <b>${p.round}</b></li><li>ถึงไทย <b>${p.days}</b></li></ul><div class="fit">เหมาะกับ: ${p.fit}</div></article>`).join("");
+  const seg = $("seg");
+  seg.innerHTML = PLANS.map(p => `<button type="button" data-p="${p.id}" aria-pressed="${p.id===plan}">${p.name} ${p.kg}฿</button>`).join("");
+  seg.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; plan = b.dataset.p; for (const x of seg.querySelectorAll("button")) x.setAttribute("aria-pressed", x.dataset.p === plan); calc(); });
+  $("presets").innerHTML = PRESETS.map(([n,k]) => `<button type="button" data-k="${k}">+ ${n} ~${k} กก.</button>`).join("");
+  $("presets").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; $("kg").value = Math.round(((+$("kg").value||0) + +b.dataset.k)*100)/100; calc(); });
+  $("boxes").innerHTML = BOXES.map(([n,w,l,h]) => `<button type="button" data-b="${w},${l},${h}">${n} ${w}×${l}×${h}</button>`).join("");
+  $("boxes").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const [w,l,h] = b.dataset.b.split(","); $("dW").value = w; $("dL").value = l; $("dH").value = h; calc(); });
+  $("kgClear").addEventListener("click", () => { $("kg").value = 0; for (const id of ["dW","dL","dH"]) $(id).value = ""; calc(); });
+  function calc(){
+    const won = Math.max(0, +$("won").value || 0), kg = Math.max(0, +$("kg").value || 0);
+    const w = +$("dW").value||0, l = +$("dL").value||0, h = +$("dH").value||0, vol = w>0&&l>0&&h>0 ? Math.round(w*l*h/6000*100)/100 : 0;
+    const air = plan.startsWith("air"), use = air ? Math.max(kg, vol) : kg;
+    let r = +rate.shop;
+    if ($("mode").value === "web") { r = +rate.r[0]; MIN.forEach((m,i) => { if (won >= m) r = +rate.r[i]; }); }
+    let goods = won * r; if (won > 0 && won < 30000) goods += +rate.add;
+    const p = PLANS.find(x => x.id === plan); let ship = use * p.kg; if (use > 0 && use < 1) ship += 15;
+    goods = Math.round(goods*100)/100; ship = Math.round(ship*100)/100;
+    $("oGoods").textContent = baht(goods) + " (เรต " + r.toFixed(4) + ")";
+    $("oKg").textContent = use.toLocaleString("th-TH",{maximumFractionDigits:2}) + " กก." + (vol ? (!air ? " (ทางเรือคิดน้ำหนักจริง)" : vol > kg ? " (ปริมาตร " + vol + " กก.)" : " (น้ำหนักจริง)") : "");
+    $("oShip").textContent = baht(ship);
+    $("oTotal").textContent = baht(Math.round((goods+ship)*100)/100);
+  }
+  $("calc").addEventListener("input", calc);
+  $("calc").addEventListener("submit", e => e.preventDefault());
+  $("rSave").addEventListener("click", async () => {
+    const d = {ts:Date.now(), r:[+$("r0").value, +$("r1").value, +$("r2").value], shop:+$("rShop").value, add:+$("rAdd").value || 0};
+    if (d.r.some(x => !(x > 0)) || !(d.shop > 0)) { $("rMsg").textContent = "ใส่เรตให้ครบทุกช่อง"; return; }
+    $("rMsg").textContent = "กำลังบันทึก…";
+    try { await db.doc("site/rates").set(d); $("rMsg").textContent = "บันทึกเรตแล้ว " + thStamp(d.ts); } catch (err) { $("rMsg").textContent = errText(err); }
+  });
+
+  /* ---------- calendar ---------- */
+  const typeOpts = Object.entries(TYPES).map(([k,v]) => `<option value="${k}">${v}</option>`).join("");
+  $("legend").innerHTML = Object.entries(TYPES).map(([k,v]) => `<span><i class="t-${k}"></i>${v}</span>`).join("");
+  $("dows").innerHTML = DOW.map(d => `<div class="dow">${d}</div>`).join("");
+  $("eType").innerHTML = typeOpts; $("sType").innerHTML = typeOpts;
+  $("sDow").innerHTML = DOWF.map((d,i) => `<option value="${i}">${d}</option>`).join("");
+  $("sDow").value = "2";
+  function monthEvents(y, m){
+    const out = events.filter(e => +e.date.slice(0,4) === y && +e.date.slice(5,7) === m+1).map(e => ({...e, rec:false}));
+    const closed = new Set(out.filter(e => e.type === "close").map(e => e.date));
+    const days = new Date(y, m+1, 0).getDate();
+    for (let d = 1; d <= days; d++) { const dt = new Date(y, m, d), s = ymd(dt); if (closed.has(s)) continue; sched.forEach((r,i) => { if (+r.dow === dt.getDay()) out.push({id:"rec"+i+s, date:s, type:r.type, label:r.label, rec:true}); }); }
+    return out;
+  }
+  function renderCal(){
+    $("mTitle").textContent = MONTHS[viewM] + " " + (viewY + 543);
+    const first = new Date(viewY, viewM, 1), start = new Date(viewY, viewM, 1 - first.getDay());
+    const all = [...monthEvents(viewY, viewM), ...monthEvents(viewM === 0 ? viewY-1 : viewY, (viewM+11)%12), ...monthEvents(viewM === 11 ? viewY+1 : viewY, (viewM+1)%12)];
+    const byDate = {}; for (const e of all) (byDate[e.date] ||= []).push(e);
+    const live = admin && admView; let h = "";
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+      if (i >= 35 && d.getMonth() !== viewM) break;
+      const s = ymd(d), evs = (byDate[s] || []).sort((a,b) => ORDER.indexOf(a.type) - ORDER.indexOf(b.type));
+      const cls = ["day", d.getMonth()!==viewM?"out":"", d.getDay()===0?"sun":"", s===todayS?"today":""].join(" ");
+      h += `<button type="button" class="${cls}" data-d="${s}" aria-label="${d.getDate()} ${MONTHS[d.getMonth()]}${evs.length?" มี "+evs.length+" กำหนดการ":""}"${live?"":' tabindex="-1"'}><span class="d">${d.getDate()}</span>${d.getDay()===0?'<span class="sunl">ชิปปิ้งหยุด</span>':""}${evs.map(e => `<span class="ev t-${esc(e.type)}">${esc(e.label || TYPES[e.type] || "")}</span>`).join("")}</button>`;
+    }
+    $("days").innerHTML = h;
+    const list = monthEvents(viewY, viewM).sort((a,b) => a.date.localeCompare(b.date) || ORDER.indexOf(a.type) - ORDER.indexOf(b.type));
+    const groups = []; for (const e of list) { const g = groups[groups.length-1]; if (g && g.date === e.date) g.items.push(e); else groups.push({date:e.date, items:[e]}); }
+    const isNow = viewY === now.getFullYear() && viewM === now.getMonth(), full = (admin && admView) || agOpen;
+    const startIdx = isNow ? Math.max(0, groups.findIndex(g => g.date >= todayS)) : 0;
+    const shown = full ? groups : (groups.findIndex(g => g.date >= todayS) < 0 && isNow ? [] : groups.slice(startIdx, startIdx + 5));
+    const chip = e => { const txt = e.type === "close" ? (e.label || TYPES.close) : (TYPES[e.type] || "อื่นๆ") + (e.label ? " · " + e.label : ""); return `<span class="ev t-${esc(e.type)}">${esc(txt)}${e.rec ? " · รอบประจำ" : `<button type="button" class="x" data-del="${esc(e.id)}">ลบ</button>`}</span>`; };
+    $("agenda").innerHTML = shown.length ? shown.map(g => `<li class="${g.date < todayS ? "past" : ""}"><span class="dt">${+g.date.slice(8,10)} ${MS[+g.date.slice(5,7)-1]}</span><span class="chips2">${g.items.map(chip).join("")}</span></li>`).join("") : `<li class="empty">${groups.length ? "รอบของเดือนนี้ผ่านไปแล้ว ดูเดือนถัดไปได้เลย" : "ยังไม่มีกำหนดการเดือนนี้ ดูประกาศรอบส่งล่าสุดบน X @sarang_sajang หรือทักไลน์ชิปปิ้ง"}</li>`;
+    const hidden = groups.length - shown.length;
+    $("agTog").innerHTML = (admin && admView) || !groups.length || (!agOpen && hidden <= 0) ? "" : `<button type="button" class="agtog" id="agBtn" aria-expanded="${agOpen}">${agOpen ? "ย่อ ▴" : "ดูทั้งเดือน (อีก " + hidden + " วัน) ▾"}</button>`;
+    $("rulesList").innerHTML = sched.length ? sched.map((r,i) => `<li><span>ทุกวัน${esc(DOWF[+r.dow]||"")} · ${esc(TYPES[r.type]||"")}${r.label?" · "+esc(r.label):""}</span><button type="button" class="x" data-rdel="${i}">ลบ</button></li>`).join("") : `<li class="empty">ยังไม่มีรอบประจำ</li>`;
+  }
+  $("agTog").addEventListener("click", e => { if (!e.target.closest("#agBtn")) return; agOpen = !agOpen; renderCal(); });
+  $("mPrev").addEventListener("click", () => { agOpen = false; viewM--; if (viewM < 0) { viewM = 11; viewY--; } renderCal(); });
+  $("mNext").addEventListener("click", () => { agOpen = false; viewM++; if (viewM > 11) { viewM = 0; viewY++; } renderCal(); });
+  $("days").addEventListener("click", e => { const b = e.target.closest(".day"); if (!b || !(admin && admView)) return; $("eDate").value = b.dataset.d; $("eLabel").focus(); });
+  $("eAdd").addEventListener("click", async () => {
+    const d = {date:$("eDate").value, type:$("eType").value, label:$("eLabel").value.trim().slice(0,60)};
+    if (!d.date) { $("eMsg").textContent = "เลือกวันที่ก่อน"; return; }
+    $("eMsg").textContent = "กำลังบันทึก…";
+    try { await db.collection("events").add(d); $("eMsg").textContent = "เพิ่มแล้ว"; $("eLabel").value = ""; } catch (err) { $("eMsg").textContent = errText(err); }
+  });
+  $("agenda").addEventListener("click", e => { const b = e.target.closest("[data-del]"); if (!b) return; alertMsg = err => { $("eMsg").textContent = errText(err); }; armDelete(b, () => db.collection("events").doc(b.dataset.del).delete()); });
+  async function saveSched(next, msgEl){ msgEl.textContent = "กำลังบันทึก…"; try { await db.doc("site/schedule").set({rules:next}); msgEl.textContent = "บันทึกแล้ว"; } catch (err) { msgEl.textContent = errText(err); } }
+  $("sAdd").addEventListener("click", () => { const r = {dow:+$("sDow").value, type:$("sType").value, label:$("sLabel").value.trim().slice(0,60)}; $("sLabel").value = ""; saveSched([...sched, r], $("sMsg")); });
+  $("rulesList").addEventListener("click", e => { const b = e.target.closest("[data-rdel]"); if (!b) return; alertMsg = err => { $("sMsg").textContent = errText(err); }; armDelete(b, () => saveSched(sched.filter((_,i) => i !== +b.dataset.rdel), $("sMsg"))); });
+
+  /* ---------- parcels ---------- */
+  function renderParcels(){
+    const q = $("pSearch").value.trim().toLowerCase(), showX = admin && admView;
+    const list = parcels.filter(p => !q || [p.shop,p.track,p.name,p.note].join(" ").toLowerCase().includes(q)).sort((a,b) => (b.date||"").localeCompare(a.date||""));
+    $("pBody").innerHTML = list.length ? list.map(p => `<tr><td class="num" data-l="วันที่เข้าโกดัง">${esc(thDate(p.date))}</td><td data-l="ร้าน / ผู้ส่ง">${esc(p.shop)}</td><td class="num" data-l="เลขพัสดุ">${esc(p.track)}</td><td data-l="ชื่อบนกล่อง">${esc(p.name)}</td><td class="num" data-l="น้ำหนัก">${p.kg?esc(p.kg)+" กก.":""}</td><td data-l="หมายเหตุ">${esc(p.note)}${showX?` <button type="button" class="x" data-pdel="${esc(p.id)}">ลบ</button>`:""}</td></tr>`).join("") : `<tr><td colspan="6" class="empty" style="padding:16px">${q ? "ไม่พบพัสดุที่ค้นหา" : "ตอนนี้ไม่มีพัสดุรอเจ้าของ"}</td></tr>`;
+  }
+  $("pSearch").addEventListener("input", renderParcels);
+  $("pAdd").addEventListener("click", async () => {
+    const d = {date:$("pDate").value, shop:$("pShop").value.trim(), track:$("pTrack").value.trim(), name:$("pName").value.trim(), kg:$("pKg").value ? +$("pKg").value : null, note:$("pNote").value.trim()};
+    if (!d.date || !(d.shop || d.track || d.name)) { $("pMsg").textContent = "ใส่วันที่ และร้าน เลขพัสดุ หรือชื่อบนกล่องอย่างน้อยหนึ่งอย่าง"; return; }
+    $("pMsg").textContent = "กำลังบันทึก…";
+    try { await db.collection("parcels").add(d); $("pMsg").textContent = "เพิ่มแล้ว"; for (const id of ["pShop","pTrack","pName","pKg","pNote"]) $(id).value = ""; } catch (err) { $("pMsg").textContent = errText(err); }
+  });
+  $("pBody").addEventListener("click", e => { const b = e.target.closest("[data-pdel]"); if (!b) return; alertMsg = err => { $("pMsg").textContent = errText(err); }; armDelete(b, () => db.collection("parcels").doc(b.dataset.pdel).delete()); });
+
+  /* ---------- misc ---------- */
+  $("admToggle").addEventListener("click", () => { admView = !admView; document.body.classList.toggle("admin", admView); $("admToggle").textContent = admView ? "ดูแบบลูกค้า" : "กลับไปแก้ไข"; renderAll(); });
+  const tabs = [["tabWeb","stWeb"],["tabShip","stShip"]];
+  for (const [t,p] of tabs) $(t).addEventListener("click", () => { for (const [t2,p2] of tabs) { $(t2).setAttribute("aria-selected", t2===t); $(p2).hidden = p2 !== p; document.querySelector(`.dots[data-for="${p2}"]`).hidden = p2 !== p; } $(p).scrollLeft = 0; syncDots($(p)); });
+  function syncDots(row){ const d = document.querySelector(`.dots[data-for="${row.id}"]`); if (!d) return; const kids = [...row.children]; if (d.childElementCount !== kids.length) d.innerHTML = kids.map((_,i) => `<button type="button" aria-label="การ์ดที่ ${i+1}"></button>`).join(""); const w = kids[0] ? kids[0].getBoundingClientRect().width + 14 : 1; const idx = Math.min(kids.length-1, Math.round(row.scrollLeft / w)); [...d.children].forEach((b,i) => b.setAttribute("aria-current", i === idx)); }
+  for (const row of document.querySelectorAll(".rows")) { row.addEventListener("scroll", () => syncDots(row), {passive:true}); syncDots(row); }
+  document.addEventListener("click", e => { const b = e.target.closest(".dots button"); if (!b) return; const d = b.parentElement, row = $(d.dataset.for), i = [...d.children].indexOf(b); row.children[i] && row.scrollTo({left: row.children[i].offsetLeft - row.offsetLeft, behavior:"smooth"}); });
+  let whM = "Air";
+  function syncWh(){ $("a4").textContent = "(SRJxx-" + whM + ")" + ($("whNo").checked ? " no-repack" : ""); for (const b of $("whMode").children) b.setAttribute("aria-pressed", b.dataset.m === whM); }
+  $("whMode").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; whM = b.dataset.m; syncWh(); });
+  $("whNo").addEventListener("change", syncWh);
+  $("copyAll").addEventListener("click", async e => { const b = e.currentTarget, txt = ["a1","a2","a3","a4"].map(id => $(id).textContent).join("\n"); try { await navigator.clipboard.writeText(txt); b.textContent = "คัดลอกแล้ว"; } catch { b.textContent = "เลือกข้อความแล้วคัดลอกเอง"; } setTimeout(() => { b.textContent = "คัดลอกทั้งหมด"; }, 1800); });
+  document.addEventListener("click", async e => {
+    const b = e.target.closest(".copy"); if (!b) return;
+    try { await navigator.clipboard.writeText($(b.dataset.c).textContent); b.textContent = "คัดลอกแล้ว"; b.classList.add("done"); } catch { b.textContent = "เลือกข้อความแล้วคัดลอกเอง"; }
+    setTimeout(() => { b.textContent = "คัดลอก"; b.classList.remove("done"); }, 1800);
+  });
+  function renderAll(){ renderPosts(); renderRate(); renderCal(); renderParcels(); }
+  $("nDate").value = todayS; $("pDate").value = todayS;
+  renderAll();
+
+  /* ---------- live data ---------- */
+  (async () => {
+    const cl = window.claude;
+    if (!cl || !cl.use) return;
+    try { const user = await cl.use("user"); admin = !!(user && await user.canEdit()); if (admin) { document.body.classList.add("admin"); $("admbar").classList.add("on"); renderAll(); } } catch {}
+    db = await cl.use("db");
+    if (!db) return;
+    $("calStatus").textContent = "กำลังโหลดข้อมูลล่าสุด…";
+    const timer = setTimeout(() => { $("calStatus").textContent = "ยังโหลดข้อมูลล่าสุดไม่ได้ ข้อมูลที่เห็นอาจไม่ใช่ล่าสุด"; }, 10000);
+    const done = m => { if (!m.fromCache) { clearTimeout(timer); $("calStatus").textContent = ""; } };
+    const fail = () => { clearTimeout(timer); $("calStatus").textContent = "โหลดข้อมูลล่าสุดไม่ได้ในตอนนี้"; };
+    db.doc("site/rates").onSnapshot(s => { if (s.exists) { const d = s.data(); if (Array.isArray(d.r) && d.r.length === 3) rate = {ts:+d.ts || DEF_RATE.ts, r:d.r.map(Number), shop:+d.shop, add:+d.add||0}; renderRate(); } done(s.metadata); }, fail);
+    db.doc("site/schedule").onSnapshot(s => { const d = s.exists ? s.data() : null; sched = d && Array.isArray(d.rules) ? d.rules.filter(r => r && TYPES[r.type] && +r.dow >= 0 && +r.dow <= 6).map(r => ({dow:+r.dow, type:r.type, label:String(r.label||"")})) : DEF_SCHED.slice(); renderCal(); }, () => {});
+    db.collection("posts").onSnapshot(s => { posts = s.docs.map(d => { const x = d.data(); return {id:d.id, title:String(x.title||""), body:String(x.body||""), date:String(x.date||""), eff:String(x.eff||""), pin:!!x.pin, ts:+x.ts||0}; }); renderPosts(); done(s.metadata); }, fail);
+    db.collection("events").onSnapshot(s => { events = s.docs.map(d => { const x = d.data(); return {id:d.id, date:String(x.date||""), type:TYPES[x.type]?x.type:"note", label:String(x.label||"")}; }).filter(e => /^\d{4}-\d\d-\d\d$/.test(e.date)); renderCal(); done(s.metadata); }, fail);
+    db.collection("parcels").onSnapshot(s => { parcels = s.docs.map(d => { const x = d.data(); return {id:d.id, date:String(x.date||""), shop:String(x.shop||""), track:String(x.track||""), name:String(x.name||""), kg:x.kg==null?"":String(x.kg), note:String(x.note||"")}; }); renderParcels(); }, () => {});
+  })();
+}
+</script>
+</body>
+</html>
